@@ -106,7 +106,7 @@
           <i data-lucide="file-check-2" class="w-6 h-6"></i>
         </div>
         <div>
-          <h1 class="font-bold text-base sm:text-lg leading-tight">Generator Berita Acara & Lampiran</h1>
+          <h1 class="font-bold text-base sm:text-lg leading-tight">Generator Berita Acara &amp; Lampiran</h1>
           <p class="text-xs text-indigo-200">SMK Negeri 1 Selong Lombok Timur</p>
         </div>
       </div>
@@ -183,14 +183,15 @@
 
           <div class="grid grid-cols-2 gap-3">
             <div>
-              <label class="block text-xs font-medium text-slate-600 mb-1">Hari</label>
-              <input type="text" id="input-hari" value="Selasa" 
-                     class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
-            </div>
-            <div>
               <label class="block text-xs font-medium text-slate-600 mb-1">Tanggal</label>
               <input type="date" id="input-tanggal" value="2026-11-25" 
                      class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-600 mb-1">Hari (Otomatis)</label>
+              <input type="text" id="input-hari" value="Rabu" readonly
+                     title="Hari terisi otomatis mengikuti tanggal yang dipilih"
+                     class="w-full px-3 py-2 border border-slate-300 rounded-lg bg-slate-100 text-slate-700 font-medium cursor-not-allowed focus:outline-none" />
             </div>
           </div>
 
@@ -210,13 +211,42 @@
           <div class="grid grid-cols-2 gap-3">
             <div>
               <label class="block text-xs font-medium text-slate-600 mb-1">Jurusan</label>
-              <input type="text" id="input-jurusan" value="Teknik Otomotif" 
-                     class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+              <select id="input-jurusan" 
+                      class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none bg-white text-slate-800 font-medium">
+                <option value="Jurusan Otomotif" selected>Jurusan Otomotif</option>
+                <option value="Jurusan Mesin">Jurusan Mesin</option>
+                <option value="Jurusan Bangunan">Jurusan Bangunan</option>
+                <option value="Jurusan Komputer (Campuran)">Jurusan Komputer (Campuran)</option>
+              </select>
             </div>
             <div>
               <label class="block text-xs font-medium text-slate-600 mb-1">Ruang / Tempat</label>
-              <input type="text" id="input-ruang" value="Ruang Kelas SMKN 1 Selong" 
-                     class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+              <select id="input-ruang" 
+                      class="w-full px-3 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:outline-none bg-white text-slate-800 font-medium">
+                <option value="Ruang R-01-D3" selected>Ruang R-01-D3</option>
+                <option value="Ruang R-02-D2">Ruang R-02-D2</option>
+                <option value="Ruang R-03-D1">Ruang R-03-D1</option>
+                <option value="Ruang R-04-C4">Ruang R-04-C4</option>
+                <option value="Ruang R-05-C3">Ruang R-05-C3</option>
+                <option value="Ruang R-06-C2">Ruang R-06-C2</option>
+                <option value="Ruang R-07-C1">Ruang R-07-C1</option>
+                <option value="Ruang R-08-K3">Ruang R-08-K3</option>
+                <option value="Ruang R-09-K2">Ruang R-09-K2</option>
+                <option value="Ruang R-10-K1">Ruang R-10-K1</option>
+                <option value="Ruang R-11-F1">Ruang R-11-F1</option>
+                <option value="Ruang R-12-F2">Ruang R-12-F2</option>
+                <option value="Ruang R-13-F3">Ruang R-13-F3</option>
+                <option value="Ruang R-14-F4">Ruang R-14-F4</option>
+                <option value="Ruang R-15-H1">Ruang R-15-H1</option>
+                <option value="Ruang R-16-H2">Ruang R-16-H2</option>
+                <option value="Ruang R-17-G1">Ruang R-17-G1</option>
+                <option value="Ruang R-18-G2">Ruang R-18-G2</option>
+                <option value="Ruang R-19-G3">Ruang R-19-G3</option>
+                <option value="Ruang R-20-G4">Ruang R-20-G4</option>
+                <option value="Ruang R-21-G5">Ruang R-21-G5</option>
+                <option value="Ruang R-22-G6">Ruang R-22-G6</option>
+                <option value="Ruang R-23-G7">Ruang R-23-G7</option>
+              </select>
             </div>
           </div>
 
@@ -282,7 +312,7 @@
         <div class="bg-slate-50 px-4 py-3 border-b border-slate-200 flex items-center justify-between">
           <h2 class="font-semibold text-slate-800 flex items-center gap-2 text-sm sm:text-base">
             <i data-lucide="users" class="w-4 h-4 text-emerald-600"></i>
-            Daftar Siswa & Kehadiran
+            Daftar Siswa &amp; Kehadiran
           </h2>
           <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-medium">Hal 2</span>
         </div>
@@ -341,7 +371,7 @@
               </table>
             </div>
           </div>
-          <p class="text-[11px] text-slate-400">Status & keterangan yang diubah di sini akan otomatis terisi di lampiran berita acara.</p>
+          <p class="text-[11px] text-slate-400">Status &amp; keterangan yang diubah di sini akan otomatis terisi di lampiran berita acara.</p>
         </div>
       </div>
 
@@ -363,7 +393,7 @@
               <div class="flex flex-col items-center justify-center text-center">
                 <i data-lucide="image-plus" class="w-6 h-6 text-slate-400 mb-1"></i>
                 <p class="text-xs text-slate-600 font-medium">Pilih Foto dari Galeri HP / Laptop</p>
-                <p class="text-[11px] text-slate-400">Maks. 4 foto • Kompresi otomatis HD (&lt; 1 MB total)</p>
+                <p class="text-[11px] text-slate-400">Maks. 4 foto • Kompresi otomatis HD (kurang dari 1 MB total)</p>
               </div>
               <input id="input-foto" type="file" accept="image/*" multiple class="hidden" />
             </label>
@@ -431,11 +461,11 @@
 
         <!-- ISI PERNYATAAN RESMI -->
         <p class="text-justify leading-relaxed mb-4 indent-8">
-          Pada hari ini <span id="view-hari" class="font-bold">Selasa</span> 
+          Pada hari ini <span id="view-hari" class="font-bold">Rabu</span> 
           tanggal <span id="view-tgl-terbilang" class="font-bold">Dua Puluh Lima</span> 
           bulan <span id="view-bln-terbilang" class="font-bold">November</span> 
           tahun <span id="view-thn-terbilang" class="font-bold">Dua Ribu Dua Puluh Enam</span> 
-          bertempat di <span id="view-ruang" class="font-bold">Ruang Kelas SMKN 1 Selong</span> Kabupaten Lombok Timur telah dilaksanakan ujian akhir semester tahun ajaran <span id="view-thn-ajaran" class="font-bold">2026/2027</span>, Mata Pelajaran <span id="view-mapel" class="font-bold">Mata Pelajaran Kejuruan</span> pada pukul <span id="view-jam-mulai" class="font-bold">08.00</span> sampai dengan pukul <span id="view-jam-selesai" class="font-bold">09.00</span> WITA.
+          bertempat di <span id="view-ruang" class="font-bold">Ruang R-01-D3</span> Kabupaten Lombok Timur telah dilaksanakan ujian akhir semester tahun ajaran <span id="view-thn-ajaran" class="font-bold">2026/2027</span>, Mata Pelajaran <span id="view-mapel" class="font-bold">Mata Pelajaran Kejuruan</span> pada pukul <span id="view-jam-mulai" class="font-bold">08.00</span> sampai dengan pukul <span id="view-jam-selesai" class="font-bold">09.00</span> WITA.
         </p>
 
         <!-- RINCIAN DATA -->
@@ -444,7 +474,7 @@
             <tr class="align-top">
               <td class="w-56 py-1">Jurusan</td>
               <td class="w-4 py-1">:</td>
-              <td class="py-1 font-bold" id="view-jurusan">Teknik Otomotif</td>
+              <td class="py-1 font-bold" id="view-jurusan">Jurusan Otomotif</td>
             </tr>
             <tr class="align-top">
               <td class="py-1">Kelas</td>
@@ -512,10 +542,10 @@
         <div class="flex justify-between items-center mb-3 text-[11.5pt]">
           <div>
             <p><span class="font-semibold">Kelas:</span> <span id="view-lampiran-kelas" class="font-bold">XI TKR 1</span></p>
-            <p><span class="font-semibold">Jurusan:</span> <span id="view-lampiran-jurusan">Teknik Otomotif</span></p>
+            <p><span class="font-semibold">Jurusan:</span> <span id="view-lampiran-jurusan">Jurusan Otomotif</span></p>
           </div>
           <div class="text-right">
-            <p><span class="font-semibold">Hari / Tanggal:</span> <span id="view-lampiran-tgl">Selasa, 25 November 2026</span></p>
+            <p><span class="font-semibold">Hari / Tanggal:</span> <span id="view-lampiran-tgl">Rabu, 25 November 2026</span></p>
             <p><span class="font-semibold">Waktu:</span> <span id="view-lampiran-jam">08.00 - 09.00 WITA</span></p>
           </div>
         </div>
@@ -572,8 +602,8 @@
 
         <div class="mb-4 text-[11.5pt]">
           <p><span class="font-semibold">Kegiatan:</span> <span id="view-doc-judul">ASESMEN SUMATIF AKHIR SEMESTER GANJIL TA 2026/2027</span></p>
-          <p><span class="font-semibold">Kelas / Ruang:</span> <span id="view-doc-kelas">XI TKR 1</span> / <span id="view-doc-ruang">Ruang Kelas SMKN 1 Selong</span></p>
-          <p><span class="font-semibold">Waktu Pelaksanaan:</span> <span id="view-doc-waktu">Selasa, 25 November 2026 (08.00 - 09.00 WITA)</span></p>
+          <p><span class="font-semibold">Kelas / Ruang:</span> <span id="view-doc-kelas">XI TKR 1</span> / <span id="view-doc-ruang">Ruang R-01-D3</span></p>
+          <p><span class="font-semibold">Waktu Pelaksanaan:</span> <span id="view-doc-waktu">Rabu, 25 November 2026 (08.00 - 09.00 WITA)</span></p>
         </div>
 
         <!-- Grid Foto Dokumentasi -->
@@ -707,19 +737,21 @@
       }, 4000);
     }
 
-    // Mapping singkatan kelas ke nama program keahlian / jurusan otomatis
+    // Mapping singkatan kelas ke pilihan dropdown Jurusan
     const JURUSAN_MAPPING = {
-      'TKR': 'Teknik Otomotif (Teknik Kendaraan Ringan)',
-      'TP': 'Teknik Mesin (Teknik Pemesinan)',
-      'TL': 'Teknik Pengelasan',
-      'TMI': 'Teknik Mekanik Industri',
-      'TME': 'Teknik Mekatronika',
-      'TKP': 'Teknik Konstruksi & Perumahan',
-      'TPG': 'Teknik Pengelasan Logam',
-      'DPIB': 'Desain Pemodelan & Informasi Bangunan',
-      'DTF': 'Desain Teknik Furnitur',
-      'DKV': 'Desain Komunikasi Visual',
-      'RPL': 'Rekayasa Perangkat Lunak'
+      'TKR': 'Jurusan Otomotif',
+      'TSM': 'Jurusan Otomotif',
+      'TP': 'Jurusan Mesin',
+      'TL': 'Jurusan Mesin',
+      'TMI': 'Jurusan Mesin',
+      'TME': 'Jurusan Mesin',
+      'TPG': 'Jurusan Mesin',
+      'TKP': 'Jurusan Bangunan',
+      'DPIB': 'Jurusan Bangunan',
+      'DTF': 'Jurusan Bangunan',
+      'DKV': 'Jurusan Komputer (Campuran)',
+      'RPL': 'Jurusan Komputer (Campuran)',
+      'TKJ': 'Jurusan Komputer (Campuran)'
     };
 
     // Dataset cadangan sesuai daftar kelas pada lembar spreadsheet
@@ -1168,13 +1200,13 @@
     }
 
     function autoDetectJurusan(className) {
-      const jurusanInput = document.getElementById('input-jurusan');
-      if (!jurusanInput) return;
+      const jurusanSelect = document.getElementById('input-jurusan');
+      if (!jurusanSelect) return;
 
       const upperClass = className.toUpperCase();
-      for (const [key, name] of Object.entries(JURUSAN_MAPPING)) {
+      for (const [key, optionValue] of Object.entries(JURUSAN_MAPPING)) {
         if (upperClass.includes(key)) {
-          jurusanInput.value = name;
+          jurusanSelect.value = optionValue;
           return;
         }
       }
@@ -1308,16 +1340,26 @@
       return String(nilai);
     }
 
+    const NAMA_HARI = [
+      "Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"
+    ];
+
     const NAMA_BULAN = [
       "Januari", "Februari", "Maret", "April", "Mei", "Juni",
       "Juli", "Agustus", "September", "Oktober", "November", "Desember"
     ];
 
+    function getNamaHariIndonesia(yearNum, monthNum, dayNum) {
+      const dateObj = new Date(yearNum, monthNum - 1, dayNum);
+      if (isNaN(dateObj.getTime())) return 'Rabu';
+      return NAMA_HARI[dateObj.getDay()];
+    }
+
     // Sinkronisasi input teks & dropdown form ke lembar pratinjau dokumen
     function syncFormInputsToPreview() {
       const judulUjian = document.getElementById('input-judul-ujian').value;
-      const hari = document.getElementById('input-hari').value;
       const tglValue = document.getElementById('input-tanggal').value; // YYYY-MM-DD
+      const hariInputEl = document.getElementById('input-hari');
       const mapel = document.getElementById('input-mapel').value;
       const jamMulai = document.getElementById('input-jam-mulai').value;
       const jamSelesai = document.getElementById('input-jam-selesai').value;
@@ -1337,13 +1379,20 @@
           dayNum = parseInt(parts[2], 10);
         }
       }
+
+      // Hitung nama hari otomatis dalam bahasa Indonesia dari tanggal terpilih
+      const hariOtomatis = getNamaHariIndonesia(yearNum, monthNum, dayNum);
+      if (hariInputEl) {
+        hariInputEl.value = hariOtomatis;
+      }
+
       const namaBulan = NAMA_BULAN[monthNum - 1] || 'November';
       const formattedTgl = `${dayNum} ${namaBulan} ${yearNum}`;
-      const formattedWaktuLengkap = `${hari}, ${formattedTgl} (${jamMulai} - ${jamSelesai} WITA)`;
+      const formattedWaktuLengkap = `${hariOtomatis}, ${formattedTgl} (${jamMulai} - ${jamSelesai} WITA)`;
 
       // Lembar 1: Berita Acara
       document.getElementById('view-judul-ujian').textContent = judulUjian;
-      document.getElementById('view-hari').textContent = hari;
+      document.getElementById('view-hari').textContent = hariOtomatis;
       document.getElementById('view-tgl-terbilang').textContent = angkaTerbilang(dayNum).trim();
       document.getElementById('view-bln-terbilang').textContent = namaBulan;
       document.getElementById('view-thn-terbilang').textContent = angkaTerbilang(yearNum).trim();
@@ -1362,7 +1411,7 @@
       // Lembar 2: Lampiran Absen
       document.getElementById('view-lampiran-kelas').textContent = currentSelectedClass || 'XI TKR 1';
       document.getElementById('view-lampiran-jurusan').textContent = jurusan;
-      document.getElementById('view-lampiran-tgl').textContent = `${hari}, ${formattedTgl}`;
+      document.getElementById('view-lampiran-tgl').textContent = `${hariOtomatis}, ${formattedTgl}`;
       document.getElementById('view-lampiran-jam').textContent = `${jamMulai} - ${jamSelesai} WITA`;
       document.getElementById('view-lampiran-pengawas').textContent = pengawas;
       document.getElementById('view-lampiran-nip').textContent = nip ? `NIP. ${nip}` : '';
@@ -1432,7 +1481,6 @@
             const canvas = document.createElement('canvas');
             const ctx = canvas.getContext('2d');
 
-            // Pertahankan resolusi tinggi (1200px) agar detail ruangan & teks tetap tajam/tidak blur
             const MAX_DIMENSION = 1200;
             let width = img.width;
             let height = img.height;
@@ -1448,14 +1496,12 @@
             canvas.width = width;
             canvas.height = height;
 
-            // Isi latar putih jika PNG transparan agar tidak menjadi hitam saat konversi JPEG
             ctx.fillStyle = '#ffffff';
             ctx.fillRect(0, 0, width, height);
             ctx.imageSmoothingEnabled = true;
             ctx.imageSmoothingQuality = 'high';
             ctx.drawImage(img, 0, 0, width, height);
 
-            // Mulai dari kualitas tinggi (0.85) dan turunkan bertahap hanya jika melewati kuota targetMaxBytes
             let quality = 0.85;
             let dataUrl = canvas.toDataURL('image/jpeg', quality);
             let byteSize = estimateBase64Bytes(dataUrl);
@@ -1466,7 +1512,6 @@
               byteSize = estimateBase64Bytes(dataUrl);
             }
 
-            // Jika masih sedikit di atas target karena foto sangat kompleks, kecilkan skala sedikit ke 960px dengan kualitas tetap jernih (0.68)
             if (byteSize > targetMaxBytes && Math.max(width, height) > 960) {
               const scale = 960 / Math.max(width, height);
               canvas.width = Math.round(width * scale);
@@ -1495,7 +1540,6 @@
       const files = Array.from(e.target.files).filter(f => f.type.startsWith('image/'));
       if (!files || files.length === 0) return;
 
-      // Batasi maksimal 4 foto agar layout halaman 3 tetap rapi dan total file < 1 MB
       const remainingSlots = Math.max(0, 4 - uploadedImages.length);
       if (remainingSlots === 0) {
         showToast('Maksimal 4 foto dokumentasi telah tercapai. Hapus salah satu foto jika ingin mengganti.', 'error');
@@ -1508,7 +1552,6 @@
         showToast(`Hanya ${remainingSlots} foto pertama yang ditambahkan (batas maksimal 4 foto).`, 'info');
       }
 
-      // Alokasikan kuota maksimal ~720 KB total untuk seluruh foto agar total file berita acara + kop + TTD tetap < 1 MB
       const expectedTotalCount = uploadedImages.length + filesToProcess.length;
       const perPhotoBudgetBytes = Math.floor((720 * 1024) / Math.max(expectedTotalCount, 1));
 
@@ -1757,7 +1800,7 @@
 
       // Event listener input & select perubahan form agar real-time ke pratinjau
       const inputs = [
-        'input-judul-ujian', 'input-mapel', 'input-hari', 'input-tanggal',
+        'input-judul-ujian', 'input-mapel', 'input-tanggal',
         'input-jam-mulai', 'input-jam-selesai', 'input-jurusan',
         'input-ruang', 'input-pengawas', 'input-nip',
         'input-catatan', 'input-foto-caption'
